@@ -2,7 +2,15 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#173f3f">
+<meta name="description" content="一家四口从杭州出发，在建德新安江、梅城与灵栖洞度过松弛清凉的三日家庭自驾行程。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="新安江畔 · 松弛三日">
+<meta property="og:description" content="建德新安江—千岛湖家庭自驾游 · 2026.08.28—08.30">
+<meta property="og:image" content="https://eliczhou233.github.io/happy-plan/assets/jiande/xinan-river.jpg">
+<meta property="og:url" content="https://eliczhou233.github.io/happy-plan/jiande-xinanjiang-3-day-trip.html">
+<link rel="canonical" href="https://eliczhou233.github.io/happy-plan/jiande-xinanjiang-3-day-trip.html">
 <title>新安江畔·松弛三日 —— 建德新安江-千岛湖家庭自驾游（2026.8.28-8.30）</title>
 <style>
 :root{
@@ -299,6 +307,495 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
   footer .foot-title{color:#000;}
   a{color:#000;text-decoration:none;}
 }
+
+/* ===== 2026 editorial refresh ===== */
+:root{
+  --ink:#283b3b;
+  --deep:#173f3f;
+  --deep-2:#235756;
+  --river:#4f8580;
+  --river-lt:#8bb4aa;
+  --mist:#edf3ef;
+  --paper:#f8f4ec;
+  --paper-deep:#eee6d8;
+  --card:#fffdf9;
+  --gold:#c89b58;
+  --peach:#d79a73;
+  --line:#dce5de;
+  --muted:#6d7d79;
+  --shadow:0 18px 55px rgba(36,65,61,.09);
+  --shadow-soft:0 8px 28px rgba(36,65,61,.07);
+  --radius-lg:26px;
+  --radius-md:18px;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+
+html{scroll-behavior:smooth;scroll-padding-top:86px;}
+body{
+  overflow-x:hidden;
+  background:
+    radial-gradient(circle at 8% 7%,rgba(215,154,115,.12),transparent 24rem),
+    radial-gradient(circle at 92% 24%,rgba(79,133,128,.10),transparent 28rem),
+    var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.8;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+  opacity:.32;
+  background-image:url("data:image/svg+xml,%3Csvg width='160' height='160' viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
+}
+a{color:inherit;}
+.wrap{max-width:980px;padding:0 30px;}
+
+/* Cover */
+.hero{
+  min-height:min(780px,92vh);
+  padding:0;
+  display:flex;
+  align-items:flex-end;
+  isolation:isolate;
+  background:
+    linear-gradient(180deg,rgba(12,38,39,.12) 0%,rgba(13,39,39,.28) 38%,rgba(13,39,39,.88) 100%),
+    url("assets/jiande/xinan-river.jpg") center 48%/cover no-repeat;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:
+    radial-gradient(circle at 18% 14%,rgba(255,255,255,.28),transparent 23%),
+    linear-gradient(90deg,rgba(10,35,35,.22),transparent 60%);
+}
+.hero .wrap{width:100%;padding-top:110px;padding-bottom:108px;}
+.hero-kicker{
+  margin-bottom:24px;
+  padding:7px 16px 7px 22px;
+  color:#f2e9da;
+  border-color:rgba(255,255,255,.5);
+  background:rgba(19,55,54,.22);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.hero h1{
+  max-width:760px;
+  font-family:var(--serif);
+  font-size:clamp(46px,7vw,76px);
+  font-weight:700;
+  letter-spacing:.08em;
+  line-height:1.13;
+  text-shadow:0 3px 28px rgba(0,0,0,.26);
+}
+.hero h1 span{display:inline;}
+.hero h1 span + span::before{content:" · ";}
+.hero-sub{max-width:750px;margin-top:18px;color:#eef3ed;font-size:clamp(16px,2vw,20px);}
+.hero-meta{max-width:800px;margin:34px 0 0;gap:10px;}
+.hero-meta span{
+  padding:7px 15px;
+  color:#f5f4ed;
+  border-color:rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.hero-seal{
+  right:7%;top:9%;width:108px;height:108px;
+  border-color:rgba(244,210,150,.72);
+  color:#f1ca86;
+  background:rgba(18,51,50,.22);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+}
+.hero-waves{position:absolute;left:0;bottom:-1px;height:72px;margin:0;}
+
+/* Sticky chapter navigation */
+.trip-nav{
+  position:sticky;
+  top:0;
+  z-index:30;
+  background:rgba(248,244,236,.88);
+  border-bottom:1px solid rgba(215,221,213,.9);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+}
+.trip-nav .wrap{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  padding-top:9px;
+  padding-bottom:9px;
+}
+.trip-nav .wrap::-webkit-scrollbar{display:none;}
+.trip-nav a{
+  flex:0 0 auto;
+  min-height:42px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 16px;
+  border-radius:999px;
+  color:#536a66;
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.08em;
+  text-decoration:none;
+  transition:.2s ease;
+}
+.trip-nav a:hover,.trip-nav a:focus-visible{background:#fff;color:var(--deep);box-shadow:var(--shadow-soft);outline:none;}
+
+/* Chapters */
+main.wrap{position:relative;}
+section{padding:84px 0 4px;}
+.sec-head{align-items:center;gap:18px;margin-bottom:34px;}
+.sec-num{
+  display:inline-grid;
+  place-items:center;
+  min-width:52px;height:52px;
+  border:1px solid rgba(200,155,88,.46);
+  border-radius:50%;
+  color:#a77c3e;
+  background:rgba(255,253,249,.72);
+  font-size:14px;
+  letter-spacing:.05em;
+}
+.sec-head h2{font-family:var(--serif);font-size:clamp(27px,4vw,36px);letter-spacing:.12em;padding:0;}
+.sec-head h2::after{display:none;}
+.sec-note{
+  max-width:780px;
+  margin:-12px 0 32px 72px;
+  color:#647773;
+  font-size:15px;
+  line-height:1.9;
+}
+
+/* Overview */
+.glance{gap:18px;}
+.glance-card{
+  min-height:225px;
+  padding:27px 24px 24px;
+  border:1px solid rgba(216,226,218,.95);
+  border-top:none;
+  border-radius:var(--radius-md);
+  box-shadow:var(--shadow-soft);
+  overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.glance-card::before{
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:5px;
+  background:linear-gradient(90deg,var(--river),var(--river-lt),var(--gold));
+}
+.glance-card::after{
+  content:attr(data-number);
+  position:absolute;
+  right:14px;
+  bottom:-24px;
+  font:700 108px/1 Georgia,serif;
+  color:rgba(79,133,128,.055);
+}
+.glance-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.glance-card .day{position:relative;z-index:1;color:#a1763f;font-size:12px;font-weight:700;}
+.glance-card h3{position:relative;z-index:1;margin:11px 0 12px;font-family:var(--serif);font-size:20px;line-height:1.48;}
+.glance-card p{position:relative;z-index:1;color:#60736f;line-height:1.8;}
+.glance-strip{margin-top:20px;}
+.chip{padding:7px 14px;background:rgba(237,243,239,.9);border-color:#d4e3dc;color:#426964;}
+
+/* Image storytelling */
+.story-photo{position:relative;margin:34px 0 14px;}
+.story-photo img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/8.7;
+  object-fit:cover;
+  border-radius:var(--radius-lg);
+  box-shadow:var(--shadow);
+  background:#dbe6e1;
+}
+.story-photo.portrait-crop img{aspect-ratio:16/9;object-position:center 52%;}
+.story-photo.cave img{object-position:center 48%;}
+.story-photo figcaption{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:18px;
+  padding:12px 8px 0;
+  color:#71817e;
+  font-size:12px;
+  line-height:1.65;
+}
+.story-photo figcaption strong{color:#48645f;font-weight:600;}
+.story-photo .photo-credit{font-size:10px;opacity:.78;text-align:right;}
+.story-photo .photo-credit a{text-underline-offset:2px;}
+.photo-duo{display:grid;grid-template-columns:1.08fr .92fr;gap:18px;margin:34px 0 14px;}
+.photo-duo .story-photo{margin:0;}
+.photo-duo .story-photo img{height:310px;min-height:310px;aspect-ratio:auto;}
+
+/* Hotel */
+.hotel{
+  border:1px solid rgba(216,226,218,.96);
+  border-radius:var(--radius-lg);
+  background:rgba(255,253,249,.94);
+  box-shadow:var(--shadow);
+}
+.hotel-top{
+  padding:28px 30px;
+  background:linear-gradient(115deg,var(--deep),#2e6864);
+}
+.hotel-top h3{font-family:var(--serif);font-size:clamp(21px,3vw,27px);}
+.hotel-score{background:#d4a65f;box-shadow:0 5px 18px rgba(0,0,0,.12);}
+.hotel-body{padding:30px;}
+.hotel-addr{padding-bottom:17px;border-bottom:1px dashed #d8e1da;}
+.hotel-grid{gap:14px 28px;}
+.hotel-grid li{padding-left:25px;line-height:1.65;}
+.hotel-grid li::before{top:8px;background:var(--peach);box-shadow:0 0 0 4px rgba(215,154,115,.12);}
+
+/* Day chapters and timeline */
+.day-block{margin:46px 0 78px;}
+.day-banner{
+  position:relative;
+  margin:0 0 24px;
+  padding:25px 28px;
+  border-radius:var(--radius-md);
+  background:linear-gradient(125deg,var(--deep),#2c6965);
+  box-shadow:var(--shadow-soft);
+  overflow:hidden;
+}
+.day-banner::after{
+  content:"";
+  position:absolute;
+  right:-45px;
+  top:-76px;
+  width:190px;height:190px;
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:50%;
+  box-shadow:0 0 0 24px rgba(255,255,255,.04),0 0 0 50px rgba(255,255,255,.025);
+}
+.day-banner .dnum{min-width:92px;font-family:Georgia,var(--serif);font-size:30px;color:#f0c77e;}
+.day-banner .dinfo{position:relative;z-index:1;}
+.day-banner .dinfo h3{font-family:var(--serif);font-size:clamp(19px,3vw,24px);}
+.day-banner .dinfo p{margin-top:5px;color:#d2e2dc;font-size:13px;}
+.timeline{padding-left:46px;margin-top:30px;}
+.timeline::before{left:13px;top:12px;bottom:14px;background:linear-gradient(var(--gold),var(--river),rgba(79,133,128,.08));}
+.tl-item{
+  margin:0 0 14px;
+  padding:20px 22px 21px;
+  border:1px solid rgba(216,226,218,.9);
+  border-radius:16px;
+  background:rgba(255,253,249,.9);
+  box-shadow:0 5px 20px rgba(36,65,61,.045);
+}
+.tl-item:last-child{padding-bottom:21px;}
+.tl-item::before{left:-41px;top:25px;width:13px;height:13px;border-width:3px;box-shadow:0 0 0 5px var(--paper);}
+.tl-item.star{
+  border-color:rgba(200,155,88,.42);
+  background:linear-gradient(135deg,#fffdf9,#fbf5e8);
+  box-shadow:0 10px 32px rgba(148,107,48,.08);
+}
+.tl-time{margin-bottom:10px;padding:4px 12px;background:#5f918b;font-size:12px;}
+.tl-item h4{font-family:var(--serif);font-size:18px;line-height:1.5;}
+.tl-item p{margin-top:4px;color:#4c625f;font-size:15px;line-height:1.82;}
+.tl-item .tip,.tl-item .warn{margin-top:12px;padding:11px 14px;font-size:13.5px;line-height:1.72;}
+.tl-item .tip{background:#edf4f0;border-color:#7fa9a0;}
+.tl-item .warn{background:#fbf3e3;border-color:#d0a15c;color:#745822;}
+.badge{margin-top:10px;padding:4px 10px;background:#f9fcfa;font-size:12px;}
+
+/* Food, mileage, checklist */
+.food-grid{gap:18px;}
+.food-card{
+  min-height:190px;
+  padding:24px 24px 22px;
+  border:1px solid rgba(216,226,218,.86);
+  border-left:1px solid rgba(216,226,218,.86);
+  border-radius:var(--radius-md);
+  box-shadow:var(--shadow-soft);
+  overflow:hidden;
+  position:relative;
+}
+.food-card::before{
+  content:"";
+  position:absolute;
+  left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(var(--river),var(--river-lt));
+}
+.food-card.alt::before{background:linear-gradient(var(--gold),#e0bc80);}
+.food-card h3{font-family:var(--serif);font-size:19px;line-height:1.5;}
+.food-card .where{margin:6px 0 10px;color:#9a7443;line-height:1.6;}
+.food-card p{font-size:14px;line-height:1.78;}
+.tbl-scroll{border:1px solid rgba(216,226,218,.88);box-shadow:var(--shadow-soft);background:var(--card);}
+.tbl{box-shadow:none;}
+.tbl th{padding:15px 18px;background:linear-gradient(110deg,var(--deep),#2c6864);}
+.tbl td{padding:15px 18px;}
+.tbl tr:nth-child(even) td{background:#f2f7f3;}
+.check{gap:12px;}
+.check li{
+  padding:17px 20px 17px 68px;
+  border-color:rgba(216,226,218,.9);
+  border-radius:15px;
+  background:rgba(255,253,249,.9);
+  box-shadow:0 5px 19px rgba(36,65,61,.04);
+  line-height:1.72;
+}
+.check li::before{
+  left:18px;
+  width:34px;height:34px;
+  display:grid;place-items:center;
+  border-radius:50%;
+  color:#a8793d;
+  background:#faf1df;
+  font-size:13px;
+}
+
+/* Closing */
+footer{
+  position:relative;
+  margin-top:92px;
+  padding:100px 0 72px;
+  color:#dbe8e2;
+  text-align:center;
+  background:
+    linear-gradient(rgba(19,55,54,.84),rgba(14,42,42,.94)),
+    url("assets/jiande/fuchun-sunset.jpg") center 58%/cover no-repeat;
+}
+footer::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0,rgba(238,196,128,.15),transparent 38%);}
+footer .wrap{position:relative;z-index:1;}
+footer .wave-top{position:absolute;left:0;top:0;height:60px;background:transparent;}
+footer .foot-title{font-family:var(--serif);font-size:clamp(24px,4vw,34px);letter-spacing:.16em;color:#fff8eb;}
+footer .foot-sub{max-width:600px;margin:12px auto 0;color:#c8dbd3;font-size:14px;line-height:1.9;}
+
+/* Portrait phone first */
+@media(max-width:700px){
+  html{scroll-padding-top:70px;}
+  body{font-size:16px;line-height:1.78;}
+  .wrap{
+    width:100%;
+    padding-left:max(17px,env(safe-area-inset-left));
+    padding-right:max(17px,env(safe-area-inset-right));
+  }
+  .hero{min-height:680px;align-items:flex-end;background-position:56% center;}
+  .hero .wrap{padding-top:92px;padding-bottom:86px;}
+  .hero-kicker{margin-bottom:19px;font-size:11px;letter-spacing:.32em;}
+  .hero h1{font-size:clamp(36px,10.8vw,46px);letter-spacing:.035em;line-height:1.2;}
+  .hero h1 span{display:block;white-space:nowrap;}
+  .hero h1 span + span{margin-top:4px;}
+  .hero h1 span + span::before{content:"";}
+  .hero-sub{max-width:345px;margin-top:16px;font-size:14px;line-height:1.75;letter-spacing:.015em;}
+  .hero-meta{display:grid;grid-template-columns:1fr;margin-top:25px;gap:8px;}
+  .hero-meta span{width:max-content;max-width:100%;font-size:12.5px;line-height:1.55;}
+  .hero-waves{height:42px;}
+  .trip-nav .wrap{gap:2px;padding-top:7px;padding-bottom:7px;}
+  .trip-nav a{min-height:44px;padding:0 13px;font-size:12px;}
+  section{padding-top:62px;}
+  .sec-head{gap:13px;margin-bottom:27px;}
+  .sec-num{min-width:43px;height:43px;font-size:12px;}
+  .sec-head h2{font-size:27px;letter-spacing:.08em;}
+  .sec-note{margin:-8px 0 25px;font-size:14px;line-height:1.85;}
+  .glance{grid-template-columns:1fr;gap:14px;}
+  .glance-card{min-height:0;padding:23px 20px 21px;}
+  .glance-card h3{font-size:19px;}
+  .glance-strip{gap:7px;}
+  .chip{font-size:12px;line-height:1.5;}
+  .hotel{border-radius:20px;}
+  .hotel-top{display:block;padding:23px 20px;}
+  .hotel-top h3{font-size:21px;line-height:1.55;}
+  .hotel-score{display:inline-block;margin-top:12px;font-size:12px;}
+  .hotel-body{padding:22px 20px;}
+  .hotel-grid{grid-template-columns:1fr;gap:12px;}
+  .story-photo,
+  .photo-duo{
+    width:calc(100% + 34px);
+    margin-left:-17px;
+    margin-right:-17px;
+  }
+  .story-photo{margin-top:26px;}
+  .story-photo img{aspect-ratio:4/3;border-radius:0;}
+  .story-photo.portrait-crop img{aspect-ratio:4/3;}
+  .story-photo figcaption{display:block;padding:10px 17px 0;font-size:11.5px;}
+  .story-photo .photo-credit{margin-top:3px;text-align:left;font-size:9.5px;}
+  .photo-duo{display:block;margin-top:26px;}
+  .photo-duo .story-photo{width:100%;margin:0 0 20px;}
+  .photo-duo .story-photo img{height:auto;min-height:0;aspect-ratio:4/3;}
+  .day-block{margin:35px 0 62px;}
+  .day-banner{display:block;padding:22px 20px;border-radius:17px;}
+  .day-banner .dnum{font-size:26px;margin-bottom:8px;}
+  .day-banner .dinfo h3{font-size:20px;line-height:1.6;}
+  .day-banner .dinfo p{font-size:12.5px;line-height:1.65;}
+  .timeline{padding-left:27px;margin-top:25px;}
+  .timeline::before{left:5px;}
+  .tl-item{padding:17px 16px 18px;margin-bottom:12px;border-radius:14px;}
+  .tl-item:last-child{padding-bottom:18px;}
+  .tl-item::before{left:-29px;top:24px;width:11px;height:11px;box-shadow:0 0 0 4px var(--paper);}
+  .tl-time{font-size:11.5px;}
+  .tl-item h4{font-size:17px;}
+  .tl-item p{font-size:14.5px;line-height:1.8;}
+  .tl-item .tip,.tl-item .warn{margin-left:-2px;margin-right:-2px;padding:10px 11px;font-size:13px;}
+  .badge{font-size:11.5px;line-height:1.55;}
+  .food-grid{grid-template-columns:1fr;gap:13px;}
+  .food-card{min-height:0;padding:21px 19px 20px;}
+  .food-card h3{font-size:18px;}
+  .tbl-scroll{overflow:visible;border:0;background:transparent;box-shadow:none;}
+  .tbl,.tbl tbody{display:block;background:transparent;}
+  .tbl thead{display:none;}
+  .tbl tr{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0;
+    margin-bottom:12px;
+    overflow:hidden;
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:var(--card);
+    box-shadow:0 5px 18px rgba(36,65,61,.045);
+  }
+  .tbl td,.tbl tr:nth-child(even) td{display:block;padding:10px 14px;border:0;background:transparent;font-size:13.5px;}
+  .tbl td:first-child{grid-column:1/-1;padding:14px 14px 10px;color:var(--deep);font-weight:700;border-bottom:1px dashed var(--line);}
+  .tbl td:nth-child(2)::before,.tbl td:nth-child(3)::before{display:block;margin-bottom:2px;color:#8a9894;font-size:10px;letter-spacing:.12em;}
+  .tbl td:nth-child(2)::before{content:"里程";}
+  .tbl td:nth-child(3)::before{content:"车程";}
+  .check li{padding:16px 16px 16px 58px;font-size:14px;}
+  .check li::before{left:14px;width:31px;height:31px;}
+  footer{margin-top:70px;padding:88px 0 62px;background-position:56% center;}
+  footer .foot-title{font-size:26px;line-height:1.55;}
+  footer .foot-sub{font-size:13px;}
+}
+
+@media(max-width:390px){
+  .hero{min-height:650px;}
+  .hero h1{font-size:37px;}
+  .sec-head h2{font-size:25px;}
+  .timeline{padding-left:24px;}
+  .tl-item::before{left:-26px;}
+}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.glance-card{transition:none;}}
+
+@media print{
+  body{background:#fff;color:#222;}
+  body::before,.trip-nav{display:none!important;}
+  .hero{min-height:650px;background:linear-gradient(rgba(14,42,42,.42),rgba(14,42,42,.82)),url("assets/jiande/xinan-river.jpg") center/cover no-repeat;color:#fff;}
+  .hero h1,.hero-sub,.hero-meta span,.hero-kicker{color:#fff;}
+  .hero-waves{display:block;}
+  section{padding-top:42px;page-break-inside:auto;}
+  .story-photo img{max-height:420px;box-shadow:none;}
+  .glance-card,.hotel,.food-card,.tbl-scroll,.check li,.tl-item{box-shadow:none;}
+  .day-banner,.hotel-top,.tbl th{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .tl-item{break-inside:avoid;}
+  footer{background:var(--deep);color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
 </style>
 </head>
 <body>
@@ -308,7 +805,7 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
   <div class="hero-seal">松弛三日</div>
   <div class="wrap">
     <span class="hero-kicker">家 庭 自 驾 · 避 暑 江 景</span>
-    <h1>新安江畔 · 松弛三日</h1>
+    <h1><span>新安江畔</span><span>松弛三日</span></h1>
     <p class="hero-sub">建德新安江 — 千岛湖家庭自驾游 · 2026.8.28（周五）— 8.30（周日）</p>
     <div class="hero-meta">
       <span>一家四口 · 夫妻俩 + 父母</span>
@@ -323,6 +820,17 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
   </svg>
 </header>
 
+<nav class="trip-nav" aria-label="行程章节导航">
+  <div class="wrap">
+    <a href="#glance">行程速览</a>
+    <a href="#hotel">酒店</a>
+    <a href="#days">逐日行程</a>
+    <a href="#food">美食</a>
+    <a href="#mileage">里程</a>
+    <a href="#checklist">出发清单</a>
+  </div>
+</nav>
+
 <main class="wrap">
 
 <!-- ===== 行程速览 ===== -->
@@ -330,17 +838,17 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
   <div class="sec-head"><span class="sec-num">壹 ·</span><h2>行程速览</h2></div>
   <p class="sec-note">8月末建德最高温可达 35–40℃；新安江因 17℃ 恒温江水，江边体感比城区低 5–8℃。行程节奏也依此安排：热的时候躲进泳池与江景房，凉的时候再出门看江看城，让爸妈舒服一些。</p>
   <div class="glance">
-    <div class="glance-card">
+    <div class="glance-card" data-number="1">
       <span class="day">DAY 1 · 8.28 周五</span>
       <h3>抵达 · 水电站 · 傍晚江钓</h3>
       <p>8:00 拱墅出发 → 新安江水电站 → 建德风味午餐 → 无边泳池午休 → 傍晚江钓+紫金滩 → 江畔夜色漫步。</p>
     </div>
-    <div class="glance-card">
+    <div class="glance-card" data-number="2">
       <span class="day">DAY 2 · 8.29 周六</span>
       <h3>晨雾 · 龙舟漂游 · 严州古城</h3>
       <p>清晨雾漫新安江（行程精华）→ 龙舟漂游赏江 → 泳池松弛 → 严州古城 → 严州府·状元楼晚餐。</p>
     </div>
-    <div class="glance-card">
+    <div class="glance-card" data-number="3">
       <span class="day">DAY 3 · 8.30 周日</span>
       <h3>溶洞避暑 · 建德菜 · 从容返杭</h3>
       <p>灵栖洞溶洞避暑 → 城区建德菜午餐 → 午后返杭，15:30–16:00 到家。</p>
@@ -350,6 +858,13 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
     <span class="chip">主题：松弛佛系 · 避暑 · 江景</span>
     <span class="chip">适合老人：平坦步道 · 电梯 · 慢节奏</span>
   </div>
+  <figure class="story-photo portrait-crop">
+    <img src="assets/jiande/xinan-river.jpg" alt="新安江大桥与清澈江面，远处是建德山城" width="1280" height="720" fetchpriority="high">
+    <figcaption>
+      <span><strong>新安江畔</strong>　清澈江水穿城而过，山、桥与日常生活相依。</span>
+      <span class="photo-credit">摄影：Simon Wade · <a href="https://commons.wikimedia.org/wiki/File:Xin%27an_Jiang_Bridge,_Jiande_City.jpg">CC BY-SA 4.0</a></span>
+    </figcaption>
+  </figure>
 </section>
 
 <!-- ===== 酒店卡片 ===== -->
@@ -387,6 +902,13 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
         <p>杭州拱墅 → 建德新安江 · 约145公里 · 车程约2小时</p>
       </div>
     </div>
+    <figure class="story-photo">
+      <img src="assets/jiande/xinan-dam.jpg" alt="新安江水电站泄洪时的山谷全景" width="1280" height="853" decoding="async">
+      <figcaption>
+        <span><strong>新安江水电站</strong>　群山之间，一座水坝连接起千岛湖与新安江。</span>
+        <span class="photo-credit">摄影：MasaneMiyaPA · <a href="https://commons.wikimedia.org/wiki/File:%E6%B3%84%E6%B4%AA%E4%B8%AD%E7%9A%84%E6%96%B0%E5%AE%89%E6%B1%9F%E6%B0%B4%E7%94%B5%E7%AB%99.jpg">CC BY-SA 4.0</a></span>
+      </figcaption>
+    </figure>
     <div class="timeline">
       <div class="tl-item">
         <span class="tl-time">08:00</span>
@@ -461,6 +983,22 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
         <h3>8月29日 周六 · 晨雾 · 龙舟漂游 · 严州古城</h3>
         <p>早起看雾 · 上午龙舟 · 正午补觉 · 傍晚进城</p>
       </div>
+    </div>
+    <div class="photo-duo">
+      <figure class="story-photo">
+        <img src="assets/jiande/meicheng.jpg" alt="梅城古镇白墙黛瓦与远处青山" width="1280" height="960" decoding="async">
+        <figcaption>
+          <span><strong>梅城古镇</strong>　白墙黛瓦顺着老街铺开，远山安静地落在屋脊之后。</span>
+          <span class="photo-credit">摄影：HoweyYuan · <a href="https://commons.wikimedia.org/wiki/File:Meicheng_Ancient_Town_20240728_171330.jpg">CC BY-SA 4.0</a></span>
+        </figcaption>
+      </figure>
+      <figure class="story-photo">
+        <img src="assets/jiande/fuchun-sunset.jpg" alt="梅城三江口落日与江面上的小船" width="1280" height="960" decoding="async">
+        <figcaption>
+          <span><strong>三江口日落</strong>　落日贴着乌龙山沉下，江面只剩一叶晚归的小舟。</span>
+          <span class="photo-credit">摄影：方的1P · <a href="https://commons.wikimedia.org/wiki/File:Sunset_in_Fuchun_River_Conflunce.jpg">CC BY-SA 4.0</a></span>
+        </figcaption>
+      </figure>
     </div>
     <div class="timeline">
       <div class="tl-item star">
@@ -541,6 +1079,13 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
         <p>建德 → 灵栖洞 → 新安江城区 → 杭州拱墅</p>
       </div>
     </div>
+    <figure class="story-photo cave">
+      <img src="assets/jiande/lingqi-cave.jpg" alt="灵栖洞内绚丽灯光映照的钟乳石景观" width="1280" height="960" decoding="async">
+      <figcaption>
+        <span><strong>灵栖洞天</strong>　盛夏走入洞中，石壁、清凉与光影把节奏慢下来。</span>
+        <span class="photo-credit">摄影：江上清风1961 · <a href="https://commons.wikimedia.org/wiki/File:%E7%81%B5%E6%B3%89%E6%B4%9E%E5%86%85%E9%92%9F%E4%B9%B3%E7%9F%B3_-_panoramio.jpg">CC BY 3.0</a></span>
+      </figcaption>
+    </figure>
     <div class="timeline">
       <div class="tl-item">
         <span class="tl-time">07:30 – 09:30</span>
@@ -662,12 +1207,11 @@ footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
 <!-- ===== 页脚 ===== -->
 <footer>
   <svg class="wave-top" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true" style="display:block;">
-    <path d="M0,0 L1440,0 L1440,20 C1200,52 960,8 720,30 C480,52 240,12 0,36 Z" fill="#f7f6f1"/>
+    <path d="M0,0 L1440,0 L1440,20 C1200,52 960,8 720,30 C480,52 240,12 0,36 Z" fill="#f8f4ec"/>
   </svg>
   <div class="wrap">
-    <p class="foot-title">数据来源与免责说明</p>
-    <p>本行程数据来源：携程、Trip.com、大众点评、美团、杭州本地宝、Klook 等公开平台（2026年8月采集）。价格与班次可能变动，请以出行时实时信息为准。</p>
-    <p style="margin-top:8px;opacity:.7;">新安江畔 · 松弛三日 —— 愿江风与晨雾，替你们收好这个夏天。</p>
+    <p class="foot-title">愿江风与晨雾，替你们收好这个夏天。</p>
+    <p class="foot-sub">新安江畔 · 松弛三日<br>一家四口的山水小住 · 2026.08.28 — 08.30</p>
   </div>
 </footer>
 
