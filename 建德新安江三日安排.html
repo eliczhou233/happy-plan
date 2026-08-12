@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新安江畔·松弛三日 —— 建德新安江-千岛湖家庭自驾游（2026.8.28-8.30）</title>
+<style>
+:root{
+  --ink:#22343a;          /* 黛青·正文 */
+  --deep:#1c4a52;         /* 深黛青 */
+  --river:#2e7d7b;        /* 江水青 */
+  --river-lt:#5ba8a0;     /* 浅江青 */
+  --mist:#e8f0ee;         /* 晨雾青 */
+  --paper:#f7f6f1;        /* 宣纸底 */
+  --card:#ffffff;
+  --gold:#c9a35c;         /* 点缀·杏金 */
+  --line:#d5e2df;
+  --muted:#6b7f82;
+  --shadow:0 6px 24px rgba(28,74,82,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+}
+.serif{font-family:"Songti SC","STSong","SimSun","PingFang SC",serif;}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px;}
+
+/* ===== 顶部标题区 ===== */
+.hero{
+  position:relative;
+  background:linear-gradient(165deg,#183f47 0%,#1c4a52 45%,#2e7d7b 100%);
+  color:#f2f7f5;
+  overflow:hidden;
+  padding:72px 0 0;
+}
+.hero .wrap{position:relative;z-index:2;}
+.hero-kicker{
+  display:inline-block;
+  letter-spacing:.5em;
+  text-indent:.5em;
+  font-size:13px;
+  color:#bfd9d2;
+  border:1px solid rgba(191,217,210,.45);
+  padding:6px 14px 6px 18px;
+  border-radius:999px;
+  margin-bottom:26px;
+}
+.hero h1{
+  font-family:"Songti SC","STSong","SimSun",serif;
+  font-size:clamp(34px,6vw,58px);
+  font-weight:700;
+  letter-spacing:.06em;
+  line-height:1.25;
+}
+.hero-sub{
+  margin-top:14px;
+  font-size:clamp(15px,2.4vw,19px);
+  color:#cfe3dd;
+  letter-spacing:.08em;
+}
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:10px;
+  margin:30px 0 46px;
+}
+.hero-meta span{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);
+  padding:6px 16px;border-radius:999px;
+  font-size:13.5px;letter-spacing:.04em;
+  backdrop-filter:blur(2px);
+}
+.hero-waves{display:block;width:100%;height:90px;margin-top:-10px;}
+.hero-seal{
+  position:absolute;right:6%;top:60px;z-index:1;
+  width:96px;height:96px;border-radius:50%;
+  border:1px solid rgba(201,163,92,.55);
+  color:var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  font-family:"Songti SC","STSong",serif;
+  font-size:22px;letter-spacing:.2em;text-indent:.2em;
+  writing-mode:vertical-rl;
+  opacity:.9;
+}
+@media(max-width:640px){.hero-seal{display:none;}.hero{padding-top:52px;}}
+
+/* ===== 章节标题 ===== */
+section{padding:54px 0 8px;}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;}
+.sec-num{
+  font-family:"Songti SC","STSong",serif;
+  font-size:15px;color:var(--gold);letter-spacing:.15em;
+  white-space:nowrap;
+}
+.sec-head h2{
+  font-family:"Songti SC","STSong","SimSun",serif;
+  font-size:clamp(24px,4vw,30px);
+  color:var(--deep);letter-spacing:.1em;
+  position:relative;padding-bottom:10px;
+}
+.sec-head h2::after{
+  content:"";position:absolute;left:0;bottom:0;
+  width:52px;height:3px;background:var(--river);border-radius:2px;
+}
+.sec-note{color:var(--muted);font-size:14px;margin:-16px 0 24px;}
+
+/* ===== 行程速览 ===== */
+.glance{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.glance-card{
+  background:var(--card);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 20px;border-top:4px solid var(--river);
+  position:relative;
+}
+.glance-card .day{
+  font-family:"Songti SC","STSong",serif;
+  color:var(--river);font-size:14px;letter-spacing:.15em;
+}
+.glance-card h3{font-size:18px;color:var(--deep);margin:6px 0 10px;letter-spacing:.04em;}
+.glance-card p{font-size:14px;color:var(--muted);}
+.glance-strip{
+  margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;
+}
+.chip{
+  display:inline-block;background:var(--mist);color:var(--deep);
+  font-size:13px;padding:4px 12px;border-radius:999px;
+  border:1px solid var(--line);
+}
+@media(max-width:700px){.glance{grid-template-columns:1fr;}}
+
+/* ===== 酒店卡片 ===== */
+.hotel{
+  background:linear-gradient(135deg,#ffffff 0%,#f2f8f6 100%);
+  border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.hotel-top{
+  background:var(--deep);color:#eef5f3;padding:22px 26px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;
+}
+.hotel-top h3{
+  font-family:"Songti SC","STSong",serif;
+  font-size:clamp(19px,3vw,23px);letter-spacing:.06em;font-weight:700;
+}
+.hotel-score{
+  background:var(--gold);color:#fff;font-weight:700;
+  padding:4px 14px;border-radius:999px;font-size:14px;letter-spacing:.03em;
+}
+.hotel-body{padding:24px 26px 26px;}
+.hotel-addr{color:var(--muted);font-size:14px;margin-bottom:16px;}
+.hotel-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;}
+.hotel-grid li{
+  list-style:none;font-size:14.5px;padding-left:22px;position:relative;
+}
+.hotel-grid li::before{
+  content:"";position:absolute;left:2px;top:10px;
+  width:9px;height:9px;border-radius:50%;
+  background:var(--river-lt);
+}
+@media(max-width:640px){.hotel-grid{grid-template-columns:1fr;}}
+
+/* ===== 时间线 ===== */
+.day-block{margin-bottom:44px;}
+.day-banner{
+  display:flex;align-items:center;gap:16px;
+  background:var(--deep);color:#eef5f3;
+  border-radius:14px;padding:16px 22px;margin-bottom:26px;
+  box-shadow:var(--shadow);
+}
+.day-banner .dnum{
+  font-family:"Songti SC","STSong",serif;
+  font-size:26px;color:var(--gold);letter-spacing:.05em;
+  white-space:nowrap;line-height:1.2;
+}
+.day-banner .dinfo h3{font-size:clamp(17px,3vw,20px);letter-spacing:.05em;}
+.day-banner .dinfo p{font-size:13px;color:#b9d3cd;margin-top:2px;}
+.timeline{position:relative;padding-left:34px;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;
+  width:2px;background:linear-gradient(var(--river-lt),var(--line));
+  border-radius:2px;
+}
+.tl-item{position:relative;padding:0 0 26px 6px;}
+.tl-item:last-child{padding-bottom:4px;}
+.tl-item::before{
+  content:"";position:absolute;left:-31px;top:7px;
+  width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--river);
+  box-shadow:0 0 0 3px rgba(46,125,123,.15);
+}
+.tl-item.star::before{background:var(--gold);border-color:var(--gold);}
+.tl-time{
+  display:inline-block;background:var(--river);color:#fff;
+  font-size:13px;font-weight:600;letter-spacing:.05em;
+  padding:2px 12px;border-radius:999px;margin-bottom:6px;
+}
+.tl-item.star .tl-time{background:var(--gold);}
+.tl-item h4{font-size:16.5px;color:var(--deep);letter-spacing:.03em;margin-bottom:4px;}
+.tl-item p{font-size:14.5px;color:#41565b;}
+.tl-item .tip{
+  margin-top:8px;font-size:13.5px;color:var(--deep);
+  background:var(--mist);border-left:3px solid var(--river-lt);
+  padding:8px 12px;border-radius:0 8px 8px 0;
+}
+.tl-item .warn{
+  margin-top:8px;font-size:13.5px;color:#7a5a1e;
+  background:#faf3e3;border-left:3px solid var(--gold);
+  padding:8px 12px;border-radius:0 8px 8px 0;
+}
+.badge{
+  display:inline-block;font-size:12.5px;padding:2px 10px;border-radius:999px;
+  background:#fff;border:1px solid var(--river-lt);color:var(--river);
+  margin:4px 6px 0 0;vertical-align:middle;
+}
+.badge.gold{border-color:var(--gold);color:#a07c33;}
+
+/* 备选餐厅小卡 */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px;}
+.duo .opt{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;font-size:14px;
+}
+.duo .opt b{color:var(--deep);display:block;margin-bottom:4px;font-size:15px;}
+.duo .opt span{color:var(--muted);font-size:13.5px;}
+@media(max-width:640px){.duo{grid-template-columns:1fr;}}
+
+/* ===== 美食清单 ===== */
+.food-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.food-card{
+  background:var(--card);border-radius:14px;box-shadow:var(--shadow);
+  padding:20px 22px;border-left:5px solid var(--river);
+}
+.food-card.alt{border-left-color:var(--gold);}
+.food-card h3{font-size:17px;color:var(--deep);letter-spacing:.03em;}
+.food-card .where{font-size:13px;color:var(--muted);margin:2px 0 8px;}
+.food-card p{font-size:14px;color:#41565b;}
+@media(max-width:700px){.food-grid{grid-template-columns:1fr;}}
+
+/* ===== 表格 ===== */
+.tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);font-size:14.5px;}
+.tbl th{
+  background:var(--deep);color:#eef5f3;text-align:left;
+  padding:12px 16px;font-weight:600;letter-spacing:.05em;font-size:14px;
+}
+.tbl td{padding:12px 16px;border-bottom:1px solid var(--line);}
+.tbl tr:last-child td{border-bottom:none;}
+.tbl tr:nth-child(even) td{background:#f4f9f7;}
+.tbl td.num{color:var(--river);font-weight:600;white-space:nowrap;}
+.tbl tfoot td{background:var(--mist);color:var(--deep);font-weight:700;}
+.tbl-scroll{overflow-x:auto;border-radius:14px;}
+
+/* ===== 清单 ===== */
+.check{counter-reset:ck;display:grid;grid-template-columns:1fr;gap:10px;}
+.check li{
+  list-style:none;counter-increment:ck;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 56px;position:relative;font-size:14.5px;
+  box-shadow:0 2px 10px rgba(28,74,82,.05);
+}
+.check li::before{
+  content:counter(ck,decimal-leading-zero);
+  position:absolute;left:16px;top:50%;transform:translateY(-50%);
+  font-family:"Songti SC","STSong",serif;
+  color:var(--gold);font-size:17px;font-weight:700;letter-spacing:.02em;
+}
+.check li b{color:var(--deep);}
+
+/* ===== 页脚 ===== */
+footer{
+  margin-top:64px;background:var(--deep);color:#a9c6c0;
+  padding:36px 0 42px;font-size:13.5px;line-height:1.9;
+}
+footer .foot-title{
+  font-family:"Songti SC","STSong",serif;color:#e8f0ee;
+  font-size:16px;letter-spacing:.15em;margin-bottom:10px;
+}
+footer .wave-top{display:block;width:100%;height:56px;background:var(--paper);}
+
+/* ===== 打印 ===== */
+@media print{
+  body{background:#fff;font-size:12px;color:#000;}
+  .hero{background:#fff;color:#000;padding-top:20px;}
+  .hero-sub,.hero-meta span{color:#333;border-color:#999;}
+  .hero-kicker{color:#333;border-color:#999;}
+  .hero-waves,.hero-seal,footer .wave-top{display:none;}
+  .glance-card,.hotel,.food-card,.tbl,.check li{box-shadow:none;border:1px solid #bbb;}
+  .day-banner{background:#eee;color:#000;-webkit-print-color-adjust:exact;}
+  .day-banner .dnum{color:#555;}
+  .day-banner .dinfo p{color:#444;}
+  .hotel-top{background:#eee;color:#000;}
+  .tbl th{background:#eee;color:#000;}
+  .tl-time{background:#555;-webkit-print-color-adjust:exact;}
+  section{padding:24px 0 4px;page-break-inside:avoid;}
+  .day-block,.tl-item{page-break-inside:avoid;}
+  footer{background:#fff;color:#333;border-top:1px solid #999;}
+  footer .foot-title{color:#000;}
+  a{color:#000;text-decoration:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 顶部标题区 ===== -->
+<header class="hero">
+  <div class="hero-seal">松弛三日</div>
+  <div class="wrap">
+    <span class="hero-kicker">家 庭 自 驾 · 避 暑 江 景</span>
+    <h1>新安江畔 · 松弛三日</h1>
+    <p class="hero-sub">建德新安江 — 千岛湖家庭自驾游 · 2026.8.28（周五）— 8.30（周日）</p>
+    <div class="hero-meta">
+      <span>一家四口 · 夫妻俩 + 父母</span>
+      <span>杭州拱墅出发 · 全程约380公里</span>
+      <span>两晚同住，不挪窝更安心</span>
+      <span>清晨活动 · 正午泳池午休 · 傍晚夜间出行</span>
+    </div>
+  </div>
+  <svg class="hero-waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C240,80 480,0 720,30 C960,60 1200,20 1440,50 L1440,90 L0,90 Z" fill="rgba(247,246,241,.35)"/>
+    <path d="M0,60 C260,95 520,25 780,55 C1040,85 1250,45 1440,65 L1440,90 L0,90 Z" fill="#f7f6f1"/>
+  </svg>
+</header>
+
+<main class="wrap">
+
+<!-- ===== 行程速览 ===== -->
+<section id="glance">
+  <div class="sec-head"><span class="sec-num">壹 ·</span><h2>行程速览</h2></div>
+  <p class="sec-note">8月末建德最高温可达 35–40℃；新安江因 17℃ 恒温江水，江边体感比城区低 5–8℃。行程节奏也依此安排：热的时候躲进泳池与江景房，凉的时候再出门看江看城，让爸妈舒服一些。</p>
+  <div class="glance">
+    <div class="glance-card">
+      <span class="day">DAY 1 · 8.28 周五</span>
+      <h3>抵达 · 水电站 · 傍晚江钓</h3>
+      <p>8:00 拱墅出发 → 新安江水电站 → 建德风味午餐 → 无边泳池午休 → 傍晚江钓+紫金滩 → 江畔夜色漫步。</p>
+    </div>
+    <div class="glance-card">
+      <span class="day">DAY 2 · 8.29 周六</span>
+      <h3>晨雾 · 龙舟漂游 · 严州古城</h3>
+      <p>清晨雾漫新安江（行程精华）→ 龙舟漂游赏江 → 泳池松弛 → 严州古城 → 严州府·状元楼晚餐。</p>
+    </div>
+    <div class="glance-card">
+      <span class="day">DAY 3 · 8.30 周日</span>
+      <h3>溶洞避暑 · 建德菜 · 从容返杭</h3>
+      <p>灵栖洞溶洞避暑 → 城区建德菜午餐 → 午后返杭，15:30–16:00 到家。</p>
+    </div>
+  </div>
+  <div class="glance-strip">
+    <span class="chip">主题：松弛佛系 · 避暑 · 江景</span>
+    <span class="chip">适合老人：平坦步道 · 电梯 · 慢节奏</span>
+  </div>
+</section>
+
+<!-- ===== 酒店卡片 ===== -->
+<section id="hotel">
+  <div class="sec-head"><span class="sec-num">贰 ·</span><h2>大本营 · 酒店</h2></div>
+  <div class="hotel">
+    <div class="hotel-top">
+      <h3>建德 · 杭州新安雷迪森酒店</h3>
+      <span class="hotel-score">携程 4.8 分 · 1890 条点评</span>
+    </div>
+    <div class="hotel-body">
+      <p class="hotel-addr">◈ 地址：建德市新安江街道南山路1号 · 三面环山，一面临江 · 两晚同住，安稳不折腾</p>
+      <ul class="hotel-grid">
+        <li>一线新安江江景，江景房推窗见江</li>
+        <li>室外无边泳池（暑期开放），正午避暑的好去处</li>
+        <li>免费停车 + 充电桩，自驾无忧</li>
+        <li>有电梯，下楼即平坦滨江绿道，适合老人散步</li>
+        <li>自助早餐，特色建德豆腐包</li>
+        <li>标准入住 14:00，Day 1 可尝试提前办理</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 逐日行程 ===== -->
+<section id="days">
+  <div class="sec-head"><span class="sec-num">叁 ·</span><h2>逐日行程</h2></div>
+
+  <!-- Day 1 -->
+  <div class="day-block">
+    <div class="day-banner">
+      <div class="dnum">Day 1</div>
+      <div class="dinfo">
+        <h3>8月28日 周五 · 抵达 · 水电站 · 傍晚江钓</h3>
+        <p>杭州拱墅 → 建德新安江 · 约145公里 · 车程约2小时</p>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-time">08:00</span>
+        <h4>拱墅出发</h4>
+        <p>绕城高速 → 杭新景高速（G25），约145公里。</p>
+        <div class="tip">周五早高峰，建议8点前上绕城，多留20分钟余量更从容。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">10:00 – 10:15</span>
+        <h4>抵达建德新安江城区</h4>
+        <p>车程约2小时，从容抵达。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">10:25 – 11:45</span>
+        <h4>新安江水电站</h4>
+        <p>距城区约6公里，车程10分钟。坝顶一侧是千岛湖、一侧是新安江，中国首座自行设计建造的大型水电站，含历史展览馆。</p>
+        <span class="badge">门票 55元/人 · 四人 220元</span>
+        <span class="badge">开放 8:00 – 16:00</span>
+        <div class="tip">刚下高速，先安排陆上参观，避免舟车劳顿叠加；坝顶露天，记得防晒、备好水。</div>
+        <div class="warn">如遇泄洪或检修会临时关闭，建议出发当天早上先电话确认。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">12:00 – 13:30</span>
+        <h4>午餐 · 莘府 · 老豆腐鱼头 · 建德菜（恒太城店）</h4>
+        <p>人均79元，携程5.0分、建德当地风味餐厅榜第2；招牌双喜鱼头皇、建德豆腐系列；商场停车方便，下高速进城顺路。</p>
+        <div class="tip">7017味道工厂留到明天中午，两家建德菜代表都能尝到。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">13:45</span>
+        <h4>酒店办理入住</h4>
+        <p>标准入住时间14:00，可以试着沟通提前；先把行李安顿好。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">14:30 – 16:45</span>
+        <h4>酒店松弛时光</h4>
+        <p>室外无边泳池、江景房午休，避开一天中最热的时段；想走走的话，也可去绿道旁咖啡馆打包一杯，沿江慢慢逛。</p>
+      </div>
+      <div class="tl-item star">
+        <span class="tl-time">17:00 – 18:45</span>
+        <h4>傍晚自由活动 · 江边垂钓 + 紫金滩</h4>
+        <p>想钓鱼的成员（任意组合）在白沙大桥附近或紫金滩旁安静岸边江钓，傍晚17:00–19:00正是8月黄金鱼口时段，避开正午暴晒，江边体感凉爽。其余成员可逛紫金滩公园/水上森林：新安江畔免费亲水公园，水杉林下纳凉散步，17–18点光线最好、适合拍照，全程平坦适老。18:45 江边汇合。</p>
+        <span class="badge">一人一竿 · 休闲垂钓合法</span>
+        <span class="badge">紫金滩 免费</span>
+        <div class="tip">合规提示：8月末已过钱塘江流域禁渔期（禁渔期为3月1日至6月30日），一人一竿休闲垂钓合法；请留意避开岸边有禁钓标识的区段（如饮用水源保护区）。</div>
+        <div class="tip">装备：手竿套装建议出发前在杭州备好（约150–200元），鱼饵可用蚯蚓/红虫/腥饵。</div>
+        <div class="warn">安全提醒：江水仅17℃，请不要涉水下水；岸位选平坦稳固的，会更安心。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">19:00 – 20:00</span>
+        <h4>晚餐</h4>
+        <p>酒店餐厅或江边餐馆，随心解决就好。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">20:00 – 20:45</span>
+        <h4>新安江夜色漫步</h4>
+        <p>晚餐后沿江滨绿道或白沙大桥段散步消食，看两岸灯光倒映江面，夜晚江雾与17℃江风清凉；步道平坦适老，走累了随时回酒店休息。</p>
+        <span class="badge">免费</span>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">21:00</span>
+        <h4>回酒店休息</h4>
+        <p>第一天，枕着江声入睡。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="day-block">
+    <div class="day-banner">
+      <div class="dnum">Day 2</div>
+      <div class="dinfo">
+        <h3>8月29日 周六 · 晨雾 · 龙舟漂游 · 严州古城</h3>
+        <p>早起看雾 · 上午龙舟 · 正午补觉 · 傍晚进城</p>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item star">
+        <span class="tl-time">05:30 – 07:00</span>
+        <h4>雾漫新安江 · 晨雾（本次行程精华）</h4>
+        <p>清晨 5:00–7:30 雾气最盛，日出前后景致尤好。酒店江边步道即可观赏，或驱车5–10分钟至白沙大桥观景。</p>
+        <span class="badge">免费</span>
+        <span class="badge">全程平坦步道 · 适合父母</span>
+        <div class="tip">7:30 之后雾散升温，建议尽量赶早，才能遇上好景致。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">07:15 – 08:15</span>
+        <h4>回酒店自助早餐</h4>
+        <p>记得尝尝特色建德豆腐包。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">09:30 – 10:30</span>
+        <h4>新安江龙舟漂游</h4>
+        <p>江滨公园风月轩码头（盛德广场旁，距酒店约2–3公里）。乘龙舟漂游约6公里江面，“水清、风凉、雾奇”，早晨江面雾气未散时尤有意境；17℃江风凉爽，全程坐船不费体力，很适合长辈。</p>
+        <span class="badge">成人 100元/人 · 双人票 198元</span>
+        <span class="badge">7–8月运营 09:00 – 20:30</span>
+        <div class="tip">建议吃过早餐再登船，从容不赶。</div>
+        <div class="warn">10人起开船，周六早上大概率成行，到码头现场确认班次；若未成行，可等下一班拼船（9:00–20:30随到随拼），或改回酒店泳池松弛，都不影响心情。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">10:45 – 12:30</span>
+        <h4>回酒店松弛</h4>
+        <p>龙舟上岸后自由安排：泳池、江景房小憩或江滨绿道随意走走，早起之后、正午之前，把节奏放到最慢。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">12:45 – 14:00</span>
+        <h4>城区午餐 · 7017味道工厂</h4>
+        <p>江滨路38号，距酒店仅3–5分钟车程；人均99元，招牌鱼头、青椒蛋蛋面，90%食材本地直供，临江位置。</p>
+        <div class="tip">若不想出门，也可在酒店餐厅解决（人均约100–150元），或试试严州府建德店（环城北路32号A，Trip.com 4.6分）、樟树底饭店（人均88元，本地老派浙菜）。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">14:15 – 15:45</span>
+        <h4>午休补觉</h4>
+        <p>早起观雾后建议好好补个觉，养足精神，傍晚从容进古城。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">16:00</span>
+        <h4>出发梅城</h4>
+        <p>约25公里，车程30分钟。</p>
+      </div>
+      <div class="tl-item star">
+        <span class="tl-time">16:30 – 19:00</span>
+        <h4>严州古城 · 梅城古镇</h4>
+        <p>1800年历史古城：古城墙、严州府衙、牌坊群、三江口——新安江与兰江在此汇为富春江，城墙上可远眺三江汇流。傍晚凉爽、光线柔和。</p>
+        <span class="badge">免费开放</span>
+        <div class="tip">可以顺带尝尝建德豆腐包、严州酥饼、玉米粿等小吃，西门街一带小吃集中。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">19:00 – 19:30</span>
+        <h4>周六古城民俗表演</h4>
+        <p>若当天有表演，以现场公告为准。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">19:00 – 20:30</span>
+        <h4>晚餐 · 严州府 · 状元楼</h4>
+        <p>严州文化主题宴席菜：干菜鸭、严州酥饼等，环境古色古香，适合家庭正餐。人均80–120元（估计）。</p>
+        <div class="warn">建议提前电话确认具体位置并订座，更稳妥。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">20:30 – 21:00</span>
+        <h4>返回酒店</h4>
+        <p>车程约30分钟。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 3 -->
+  <div class="day-block">
+    <div class="day-banner">
+      <div class="dnum">Day 3</div>
+      <div class="dinfo">
+        <h3>8月30日 周日 · 溶洞避暑 · 建德菜 · 从容返杭</h3>
+        <p>建德 → 灵栖洞 → 新安江城区 → 杭州拱墅</p>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-time">07:30 – 09:30</span>
+        <h4>自然醒 · 早餐 · 收尾时光</h4>
+        <p>自然醒、慢慢吃早餐，江边散步或泳池收尾，不赶时间。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">10:00</span>
+        <h4>退房出发</h4>
+        <p>行李装车，与新安江道别。</p>
+      </div>
+      <div class="tl-item star">
+        <span class="tl-time">10:20 – 11:45</span>
+        <h4>灵栖洞天</h4>
+        <p>车程约20分钟（17公里）。溶洞常年清凉避暑，可坐小木船入洞，也是83版《西游记》取景地。</p>
+        <span class="badge">门票 74元/人 · 四人 296元</span>
+        <div class="warn">洞内部分台阶湿滑，请陪爸妈慢慢走，留意脚下。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">12:05</span>
+        <h4>返回新安江城区</h4>
+        <p>车程约20分钟（17公里）。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">12:15 – 13:30</span>
+        <h4>午餐 · 城区建德菜收官</h4>
+        <p>首选樟树底饭店：人均88元，携程美食林收录、建德当地风味榜第5，“隐藏于深巷的老派本帮浙菜”。</p>
+        <div class="tip">建议出发前用大众点评确认具体地址；备选严州府建德店（环城北路32号A，Trip.com 4.6分，建德传统菜）。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">13:30</span>
+        <h4>上高速返杭</h4>
+        <p>杭新景高速 → 绕城高速，约145公里。</p>
+        <div class="tip">千岛湖的开阔水面，在 Day 1 水电站坝顶已饱览（一侧千岛湖、一侧新安江），Day 3 轻装返程就好。</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-time">15:30 – 16:00</span>
+        <h4>抵达杭州拱墅 · 行程结束</h4>
+        <p>周日下午错峰返程，从容到家。三日松弛之旅，圆满收官。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 美食清单 ===== -->
+<section id="food">
+  <div class="sec-head"><span class="sec-num">肆 ·</span><h2>美食清单</h2></div>
+  <div class="food-grid">
+    <div class="food-card">
+      <h3>莘府 · 老豆腐鱼头 · 建德菜（恒太城店）</h3>
+      <p class="where">Day 1 午餐 · 人均79元 · 携程5.0分 · 建德当地风味餐厅榜第2</p>
+      <p>招牌双喜鱼头皇、建德豆腐系列；商场停车方便，下高速进城顺路。</p>
+    </div>
+    <div class="food-card alt">
+      <h3>7017味道工厂</h3>
+      <p class="where">Day 2 午餐 · 江滨路38号 · 人均99元</p>
+      <p>招牌鱼头、青椒蛋蛋面；90%食材本地直供，位置临江。</p>
+    </div>
+    <div class="food-card">
+      <h3>严州府 · 状元楼</h3>
+      <p class="where">Day 2 晚餐 · 梅城古镇 · 人均80–120元（估计）</p>
+      <p>严州文化主题宴席菜：干菜鸭、严州酥饼等；环境古色古香，适合家庭正餐。建议提前电话确认位置与订座。</p>
+    </div>
+    <div class="food-card alt">
+      <h3>梅城西门街小吃</h3>
+      <p class="where">Day 2 傍晚顺带 · 严州古城内 · 小吃集中</p>
+      <p>建德豆腐包、严州酥饼、玉米粿等本地小吃。</p>
+    </div>
+    <div class="food-card">
+      <h3>樟树底饭店</h3>
+      <p class="where">Day 3 午餐首选 · 人均88元 · 建德当地风味榜第5</p>
+      <p>携程美食林收录，“隐藏于深巷的老派本帮浙菜”；建议出发前用大众点评确认地址；备选严州府建德店（环城北路32号A，Trip.com 4.6分）。</p>
+    </div>
+    <div class="food-card">
+      <h3>酒店自助早餐 · 建德豆腐包</h3>
+      <p class="where">Day 2 / Day 3 早餐 · 新安雷迪森酒店</p>
+      <p>酒店自助早餐里的本地特色——建德豆腐包，看完晨雾归来，正好来一笼。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 自驾里程表 ===== -->
+<section id="mileage">
+  <div class="sec-head"><span class="sec-num">伍 ·</span><h2>自驾里程表</h2></div>
+  <div class="tbl-scroll">
+    <table class="tbl">
+      <thead>
+        <tr><th>路段</th><th style="width:22%">里程</th><th style="width:32%">车程</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>杭州拱墅 → 建德新安江城区</td><td class="num">约145公里</td><td>约2小时（杭新景高速）</td></tr>
+        <tr><td>新安江城区 → 新安江水电站</td><td class="num">约6公里</td><td>10分钟</td></tr>
+        <tr><td>酒店 → 梅城古镇</td><td class="num">约25公里</td><td>30分钟</td></tr>
+        <tr><td>酒店 → 灵栖洞</td><td class="num">约17公里</td><td>20分钟</td></tr>
+        <tr><td>灵栖洞 → 建德新安江城区</td><td class="num">约17公里</td><td>20分钟</td></tr>
+        <tr><td>建德新安江城区 → 杭州拱墅</td><td class="num">约145公里</td><td>约2小时</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== 出发前确认清单 ===== -->
+<section id="checklist">
+  <div class="sec-head"><span class="sec-num">陆 ·</span><h2>出发前确认清单</h2></div>
+  <ol class="check">
+    <li><b>酒店：</b>携程/飞猪预订 8.28–8.30 江景房2间（两晚），可尝试沟通提前入住。</li>
+    <li><b>龙舟漂游：</b>周六（8.29）早上到风月轩码头现场确认拼船班次（10人起开船）；若未成行，等下一班或回酒店泳池松弛即可。</li>
+    <li><b>新安江水电站：</b>出发当天（8.28）早上电话确认开放状态（泄洪/检修会临时关闭）。</li>
+    <li><b>江钓：</b>第一天（8.28）傍晚就会用到，请出发前备好渔具，到江边留意禁钓标识。</li>
+    <li><b>严州府·状元楼：</b>建议提前电话确认位置与订座。</li>
+    <li><b>樟树底饭店：</b>建议出发前用大众点评确认地址与营业时间，备选严州府建德店。</li>
+    <li><b>天气：</b>建议出发前一周关注预报（可能38℃+高温或台风尾部降雨），备好防晒帽/伞。</li>
+    <li><b>携带：</b>泳衣泳镜、薄外套（夜晚江边凉）、爸妈常用药、防蚊液。</li>
+  </ol>
+</section>
+
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <svg class="wave-top" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true" style="display:block;">
+    <path d="M0,0 L1440,0 L1440,20 C1200,52 960,8 720,30 C480,52 240,12 0,36 Z" fill="#f7f6f1"/>
+  </svg>
+  <div class="wrap">
+    <p class="foot-title">数据来源与免责说明</p>
+    <p>本行程数据来源：携程、Trip.com、大众点评、美团、杭州本地宝、Klook 等公开平台（2026年8月采集）。价格与班次可能变动，请以出行时实时信息为准。</p>
+    <p style="margin-top:8px;opacity:.7;">新安江畔 · 松弛三日 —— 愿江风与晨雾，替你们收好这个夏天。</p>
+  </div>
+</footer>
+
+</body>
+</html>
